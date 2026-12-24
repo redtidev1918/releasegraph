@@ -38,8 +38,6 @@ repositories:
     enabled: true
   - name: redtidev1918/pixiv-token-getter
     enabled: true
-  - name: redtidev1918/pixivflow-telepost-deploy
-    enabled: true
   - name: redtidev1918/pixivflow-webui
     enabled: true
   - name: redtidev1918/TelePress
